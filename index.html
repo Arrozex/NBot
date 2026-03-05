@@ -67,7 +67,7 @@
                     const data = await response.json();
                     messages.value.push({ role: 'bot', content: data.reply });
                 } catch (error) {
-                    messages.value.push({ role: 'bot', content: '抱歉，連線發生錯誤，請稍後再試！' });
+                    messages.value.push({ role: 'bot', content: '連線發生錯誤，請稍後再試！' });
                 } finally {
                     isLoading.value = false;
                 }
@@ -79,4 +79,5 @@
 </script>
 
 </body>
+
 </html>
